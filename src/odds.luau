@@ -6,13 +6,13 @@ type odds = ((odds: number) -> (boolean, number)) & ((successes: number, total: 
 local function odds(wins: number, total: number?): (boolean, number)
 	local total = total or wins
 	local roll = math.random(total)
-	
+
 	local success = roll < wins
 	if not total then
 		success = roll == 1
 	end
-	
-	return success, roll 
+
+	return success, roll
 end
 
 
