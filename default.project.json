@@ -1,0 +1,6 @@
+{
+    "name": "mug",
+    "tree": {
+        "$path": "src"
+    }
+}
