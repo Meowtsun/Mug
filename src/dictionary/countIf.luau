@@ -1,6 +1,5 @@
 
-local Mug = script:FindFirstAncestor('Mug')
-local builtIn = require(Mug.buitIn)
+local builtIn = require '../builtIn'
 
 type predicate<i, v> = (value: v, key: i) -> (boolean)
 
