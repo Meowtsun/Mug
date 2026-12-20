@@ -1,6 +1,5 @@
 
-local Mug = script:FindFirstAncestor('Mug')
-local indexer = require(Mug.Helper.Indexer)
+local indexer = require './Helper/Indexer'
 
 local dictionary = {
 	reconcile = require(script.reconcile),
